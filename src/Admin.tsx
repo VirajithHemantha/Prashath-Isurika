@@ -17,7 +17,7 @@ export default function Admin() {
 
   const generateMessage = (link: string) => {
     const greeting = prefix.toLowerCase() === 'dear' ? `Dear ${guestName}` : `Dear ${prefix} ${guestName}`;
-    return `${greeting} ❤️\n\nWith joyful hearts, we warmly invite you to celebrate one of the most special days of our lives as we begin our journey together.\n\n📅 Date: December 4, 2027 (Saturday)\n⏰ Time: 04:00 PM Onwards\n📍 Venue: Royal Ramesses, Seeduwa\n\nPlease view our wedding invitation and all the event details through the link below 🌐:\n\n${link}\n\nYour presence would truly mean the world to us, and we would be honored to celebrate this beautiful moment together.\n\nWith love,\n❤️ Rashmi & Eranga`;
+    return `${greeting} ❤️\n\nWith joyful hearts, we warmly invite you to celebrate one of the most special days of our lives as we begin our journey together.\n\n📅 Date: January 18, 2027 (Monday)\n⏰ Time: 09:00 AM to 04:00 PM\n💍 Poruwa Ceremony: 10:47 AM\n📍 Venue: The Grand Chariot Hotel, Ballapana, Galigamuwa\n\nPlease view our wedding invitation and all the event details through the link below 🌐:\n\n${link}\n\nYour presence would truly mean the world to us, and we would be honored to celebrate this beautiful moment together.\n\nWith love,\n❤️ Prashath & Isurika`;
   };
 
   const copyToClipboard = (text: string) => {
