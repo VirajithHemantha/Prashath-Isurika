@@ -811,7 +811,7 @@ export default function WeddingInvitation() {
                     {/* The Hotel Image */}
                     <div className="absolute inset-0 w-full h-full scale-[1.2] group-hover:scale-[1.15] transition-transform duration-[2s]">
                       <img
-                        src="/images (3).jpg"
+                        src="/WhatsApp Image 2026-12-15 at 14.09.50.jpeg"
                         className="w-full h-full object-cover hover:scale-105 transition-all duration-1000"
                         alt="The Grand Chariot Hotel"
                       />
