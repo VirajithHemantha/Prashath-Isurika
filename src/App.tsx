@@ -405,7 +405,7 @@ export default function WeddingInvitation() {
               <img src={flowerCornerImage} className="w-full h-full object-contain -rotate-90" alt="" />
             </div>
             <div className="absolute top-0 right-0 w-44 h-44 pointer-events-none overflow-hidden z-20">
-              <img src={flowerCornerImage} className="w-full h-full object-contain" alt="" />
+              <img src={flowerCornerImage} className="block w-full h-auto" alt="" />
             </div>
           </motion.div>
         ) : (
@@ -804,21 +804,21 @@ export default function WeddingInvitation() {
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    className="relative w-full max-w-[450px] mx-auto aspect-[4/5] md:aspect-[3/4] rounded-t-full rounded-b-[2rem] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.15)] border-[12px] border-white bg-theme-100 overflow-hidden group"
+                    className="relative w-full max-w-[450px] mx-auto rounded-[2rem] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.15)] border-[12px] border-white bg-theme-100 overflow-hidden group"
                   >
-                    <div className="absolute inset-0 border border-gold-200 rounded-t-full rounded-b-[1.5rem] pointer-events-none z-10" />
+                    <div className="absolute inset-0 border border-gold-200 rounded-[1.5rem] pointer-events-none z-10" />
 
                     {/* The Hotel Image */}
-                    <div className="absolute inset-0 w-full h-full scale-[1.2] group-hover:scale-[1.15] transition-transform duration-[2s]">
+                    <div className="relative w-full">
                       <img
                         src="/WhatsApp Image 2026-12-15 at 14.09.50.jpeg"
-                        className="w-full h-full object-cover hover:scale-105 transition-all duration-1000"
+                        className="block w-full h-auto"
                         alt="The Grand Chariot Hotel"
                       />
                     </div>
 
                     {/* Elegant fade overlay at bottom */}
-                    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-white via-white/80 to-transparent h-32 pointer-events-none z-10 flex items-end justify-center pb-6">
+                    <div className="absolute inset-x-0 bottom-0 h-20 pointer-events-none z-10 flex items-end justify-center pb-6">
                       <p className="text-[8px] uppercase tracking-widest text-stone-500 font-bold bg-white/90 px-5 py-2 rounded-full shadow-sm backdrop-blur-md inline-flex items-center gap-2">
                         <span className="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse" />
                         View on Map
