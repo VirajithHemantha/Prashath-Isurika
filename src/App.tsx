@@ -747,6 +747,54 @@ export default function WeddingInvitation() {
               </div>
             </section>
 
+            {/* Pre-shoot Gallery Section */}
+            <section className="cv-auto py-24 md:py-36 bg-[#FDFBF7] relative overflow-hidden">
+              <div className="absolute inset-0 opacity-5 paper-grain pointer-events-none" />
+              <div className="container mx-auto px-4 max-w-6xl relative z-10 flex flex-col items-center">
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  className="text-center mb-12 md:mb-16"
+                >
+                  <div className="flex items-center gap-4 md:gap-8 justify-center mb-6 opacity-70">
+                    <div className="h-[2px] w-16 md:w-32 bg-gradient-to-r from-transparent to-gold-400" />
+                    <div className="w-2 h-2 rotate-45 bg-theme-600 shrink-0" />
+                    <div className="h-[2px] w-16 md:w-32 bg-gradient-to-l from-transparent to-gold-400" />
+                  </div>
+                  <h2 className="font-cinzel text-[31px] md:text-5xl text-theme-900 tracking-widest font-bold leading-[1.4]">
+                    Our <span className="font-playball text-theme-700 italic tracking-normal text-[37px] md:text-7xl ml-2">Moments</span>
+                  </h2>
+                </motion.div>
+
+                <div className="w-full grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
+                  {[
+                    { n: 1, cls: 'col-span-2 aspect-[3/2] md:aspect-auto' },
+                    { n: 2, cls: 'aspect-[2/3]' },
+                    { n: 3, cls: 'aspect-[2/3]' },
+                    { n: 4, cls: 'aspect-[2/3]' },
+                    { n: 5, cls: 'aspect-[2/3]' },
+                  ].map(({ n, cls }, i) => (
+                    <motion.div
+                      key={n}
+                      initial={{ opacity: 0, y: 30 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.6, delay: i * 0.08 }}
+                      className={`${cls} overflow-hidden rounded-xl shadow-[0_10px_30px_-10px_rgba(0,0,0,0.25)] border-4 border-white`}
+                    >
+                      <img
+                        src={`/gallery/gallery-${n}.jpg`}
+                        alt={`Prashath & Isurika pre-shoot ${n}`}
+                        loading="lazy"
+                        className="w-full h-full object-cover block hover:scale-105 transition-transform duration-700"
+                      />
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+            </section>
+
             {/* Venue Location Section */}
             <section className="cv-auto py-24 md:py-36 bg-[#FFFFFF] relative overflow-hidden">
               {/* Decorative Background */}
